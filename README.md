@@ -32,7 +32,7 @@ Chef is easy to use for local development without changes. Read on for instructi
 
 ### Running Locally
 
-Note: This will use the hosted Convex control plane to provision Convex projects. However, Chef tokens used in this enviroment will not count towards usage in your Convex account.
+Note: This will use the hosted Convex control plane to provision Convex projects. However, Chef tokens used in this environment will not count towards usage in your Convex account.
 
 **1. Clone the project**
 
