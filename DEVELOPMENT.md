@@ -47,6 +47,8 @@ npx convex dev
 # to use the hot-reloading dev server.
 ```
 
+Google API keys: The main app uses GOOGLE_API_KEY. The test-kitchen evaluations use GOOGLE_GENERATIVE_AI_API_KEY (standard for @ai-sdk/google). If you will run evaluations, set both.
+
 ### Submitting PRs
 
 Probably set up an editor plugin for running prettier on save.

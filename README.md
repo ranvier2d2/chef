@@ -84,6 +84,11 @@ OPENAI_API_KEY=<your api key>
 XAI_API_KEY=<your api key>
 ```
 
+Note:
+- The main app expects GOOGLE_API_KEY for Google models.
+- The test-kitchen evaluations expect GOOGLE_GENERATIVE_AI_API_KEY (the standard name used by @ai-sdk/google).
+If you plan to run evaluations from test-kitchen, set both GOOGLE_API_KEY and GOOGLE_GENERATIVE_AI_API_KEY.
+
 Note: You can also add your own API keys through the Chef settings page.
 
 **6. Run Chef backend and frontend**
