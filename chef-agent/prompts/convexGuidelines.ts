@@ -122,7 +122,7 @@ export default mutation({
 });
 \`\`\`
 
-- NEVER use return validators when getting started writing an app. For example:
+- When first getting started, you can omit return validators to move quickly. Add explicit \`returns\` validators once your API stabilizes or for production-hardening. For example:
 
 \`\`\`ts
 import { mutation } from "./_generated/server";
@@ -132,13 +132,15 @@ export default mutation({
   args: {
     simpleArray: v.array(v.union(v.string(), v.number())),
   },
-  // Do NOT include a return validator with the \`returns\` field.
+  // Early iteration: it's okay to omit \`returns\`.
+  // Later/production: add an explicit return validator, e.g.:
   // returns: v.number(),
   handler: async (ctx, args) => {
     //...
     return 100;
   },
 });
+- Note: If your repository's rules (for example, convex_rules.mdc) require return validators, follow those rules. The guidance above is intended to speed up early iteration; add explicit return validators once your API stabilizes or when adhering to production standards.
 \`\`\`
 
 ### Function registration
