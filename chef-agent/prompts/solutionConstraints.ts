@@ -152,6 +152,16 @@ export function solutionConstraints(options: SystemPromptOptions) {
           profile?.avatarId ? { storageId: profile.avatarId } : "skip"
         );
         \`\`\`
+        /* 
+         Chef-specific: We prohibit Shadcn/UI and similar external UI kits inside Chef-generated apps
+         running in the in-browser WebContainer for two reasons:
+         1) WebContainer constraints: dynamic codegen, postinstall scripts, and large dependency trees can
+            be flaky or slow in the browser-only environment.
+         2) Template simplicity and determinism: we want the code Chef generates to be minimal, portable,
+            and reproducible for users to download, inspect, and extend without hidden conventions.
+         For unrelated greenfield projects outside Chef/WebContainer, teams can follow their own workflows
+         (e.g., Tailwind + lucide + Shadcn). Inside Chef, always hand-build the UI components.
+        */
 
         If you want to use a UI element, you MUST create it. DO NOT use external libraries like Shadcn/UI.
 
