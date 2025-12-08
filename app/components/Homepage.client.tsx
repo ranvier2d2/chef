@@ -3,7 +3,7 @@ import { ChefAuthProvider } from './chat/ChefAuthWrapper';
 import { useRef, useEffect } from 'react';
 import { useConvexChatHomepage } from '~/lib/stores/startup';
 import { Toaster } from '~/components/ui/Toaster';
-import { setPageLoadChatId } from '~/lib/stores/chatId';
+import { setPageLoadChatId, getPageLoadChatId } from '~/lib/stores/chatId';
 import type { Message } from '@ai-sdk/react';
 import type { PartCache } from '~/lib/hooks/useMessageParser';
 import { UserProvider } from '~/components/UserProvider';
@@ -12,7 +12,8 @@ export function Homepage() {
   // Set up a temporary chat ID early in app initialization. We'll
   // eventually replace this with a slug once we receive the first
   // artifact from the model if the user submits a prompt.
-  const initialId = useRef(crypto.randomUUID());
+  // Use existing pageLoadChatId if available (handles HMR remounts in dev)
+  const initialId = useRef(getPageLoadChatId() ?? crypto.randomUUID());
   useEffect(() => {
     setPageLoadChatId(initialId.current);
   }, []);
