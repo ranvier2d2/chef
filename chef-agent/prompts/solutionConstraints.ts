@@ -208,9 +208,9 @@ function templateInfo() {
     </file>
 
     <file path="convex/http.ts">
-      This file contains the HTTP handlers for the Convex backend. It starts with just the single
-      handler for Convex Auth, but if the user's app needs other HTTP handlers, you can add them to this
-      file. DO NOT modify the \`convex/http.ts\` file under any circumstances unless explicitly instructed to do so.
+      This file wires up Convex Auth HTTP routes and exports the HTTP router.
+      IMPORTANT: Do NOT modify the \`convex/http.ts\` file under any circumstances. It is locked.
+      Add all user-defined HTTP endpoints in \`convex/router.ts\` using \`httpRouter()\` and \`httpAction\`.
       DO NOT modify the \`convex/http.ts\` for file storage. Use an action instead.
     </file>
 
