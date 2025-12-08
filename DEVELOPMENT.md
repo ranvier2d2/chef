@@ -1,6 +1,10 @@
 # Development
 
 Below is a guide for the development and release processes of Chef. This is meant for Convex employees and is not a supported workflow for external users.
+> [!NOTE]
+> This document is intended for Convex employees working against our internal project.
+> - Open-source contributors: See the README “Running Locally” instructions (`npx convex dev --once`) to create your own project.
+> - Fork maintainers: Use your own Convex deployment with `VITE_CONVEX_URL` and `CONVEX_DEPLOYMENT` pre-configured as described in the README.
 
 There are three special branches:
 

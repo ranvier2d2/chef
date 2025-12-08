@@ -29,6 +29,11 @@ run Chef locally, you can follow the guide below.
 If you are planning on developing a fork of Chef for production use or re-distribution, your fork will need to replace the existing authentication system with your own. We recommend using the [OAuth Authorization Code Grant](https://docs.convex.dev/platform-apis/oauth-applications#implementing-oauth) flow to authorize access to Convex teams or projects. [Read more about available Platform APIs](https://docs.convex.dev/platform-apis).
 
 Chef is easy to use for local development without changes. Read on for instructions for using Chef locally.
+> [!NOTE]
+> Which setup path should I follow?
+> - Convex employees: Use the internal setup in [DEVELOPMENT.md](./DEVELOPMENT.md) to connect to the shared Convex project (see “One-time setup” with `npx convex dev --configure existing --team convex --project chef --once`).
+> - Open-source contributors: Follow this README and run `npx convex dev --once` to create your own Convex project.
+> - Fork maintainers: Use your own Convex deployment configuration; ensure `VITE_CONVEX_URL` and `CONVEX_DEPLOYMENT` are set in your environment, and skip employee-specific steps.
 
 ### Running Locally
 
