@@ -140,6 +140,7 @@ export default mutation({
     return 100;
   },
 });
+- Note: If your repository's rules (for example, convex_rules.mdc) require return validators, follow those rules. The guidance above is intended to speed up early iteration; add explicit return validators once your API stabilizes or when adhering to production standards.
 \`\`\`
 
 ### Function registration
