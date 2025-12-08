@@ -93,15 +93,15 @@ Run the following commands in your terminal:
 ```bash
 npx convex dev
 
-## in another terminal
+# in another terminal
 pnpm run dev
 ```
 
-Note: The startup order does not matter—either sequence works (you can start the frontend or the Convex backend first). Both must be running before accessing http://127.0.0.1:5173.
+Note: The startup order does not matter—either sequence works (you can start the frontend or the Convex backend first). Both must be running before accessing <http://127.0.0.1:5173>.
 
 Congratulations, you now have Chef running locally! You can log in to Chef with your existing Convex account.
 
-Note: Chef is accessible at http://127.0.0.1:{port}/ and will not work properly on http://localhost:{port}/.
+Note: Chef is accessible at <http://127.0.0.1:{port}/> and will not work properly on <http://localhost:{port}/>.
 
 ## Repository Layout
 
