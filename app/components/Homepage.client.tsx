@@ -1,6 +1,6 @@
 import { Chat } from './chat/Chat';
 import { ChefAuthProvider } from './chat/ChefAuthWrapper';
-import { useRef } from 'react';
+import { useRef, useEffect } from 'react';
 import { useConvexChatHomepage } from '~/lib/stores/startup';
 import { Toaster } from '~/components/ui/Toaster';
 import { setPageLoadChatId, getPageLoadChatId } from '~/lib/stores/chatId';
@@ -14,7 +14,9 @@ export function Homepage() {
   // artifact from the model if the user submits a prompt.
   // Use existing pageLoadChatId if available (handles HMR remounts in dev)
   const initialId = useRef(getPageLoadChatId() ?? crypto.randomUUID());
-  setPageLoadChatId(initialId.current);
+  useEffect(() => {
+    setPageLoadChatId(initialId.current);
+  }, []);
   // NB: On this path, we render `ChatImpl` immediately.
   return (
     <>
